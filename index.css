@@ -1,10 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+:root {
+		--primary-bg: #999;
+		--secondary-bg: #FFF;
+		--primary-text: #111;
+}
 html {
 		height: 100%;
-		font-family: "Victor Mono", monospace;
-		background: #FFFFF7;
+		font-family: "Intel One Mono", monospace;
+		background: var(--primary-bg);
+		color: #111;
 		cursor: url("./assets/cursor.svg") 10 24, auto;
+		text-wrap: wrap;
 }
 
 body {
@@ -15,54 +21,59 @@ body {
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		justify-content: space-between;
+
+		gap: 1rem;
 }
 
 header {
-		width: 100%;
-		height: 5%;
 
 		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+}
+
+main {
+		height: 100%;
+
+		display: flex;
+		flex-direction: column;
 		align-items: center;
 		justify-content: center;
 
 }
 
-header a {
-		color: inherit;
-		font-weight: bold;
-		font-size: large;
-		text-decoration: underline;
+pre {
+		font-weight: 900;
+		text-align: center;
+		font-size: auto;
 }
 
-main {
-		width: 100%;
-		height: 100%;
-		margin-top: 2rem;
+window {
+		display: flex;
+		flex-direction: column;
 
+		/** background: var(--primary-bg); **/
+
+		border: 1px solid var(--secondary-bg);
+}
+
+wtitle {
+		background: var(--secondary-bg);
+		color: var(--primary-text) !important;
+		font-weight: 700;
+		font-size: small;
+}
+
+wcontent {
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		justify-content: flex-end;
+
+		gap: 1rem;
+
+		padding: 1rem;
+		border: none
 }
 
-main a {
-		font-size: xx-large;
-		font-weight: bold;
-		color: inherit;
-		text-decoration: underline;
-}
 
-.me {
-		height: 480px;
-		overflow: hidden;
-}
-
-@media only screen and (max-device-width: 480px) {
-		header a {
-				font-size: xx-large;
-		}
-		main a {
-				font-size: 60px;
-		}
-}
