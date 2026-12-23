@@ -71,3 +71,7 @@ table, td {
 		border: 1px solid var(--primary-text);
 		border-collapse: collapse;
 }
+
+h1, h6 {
+		margin: 0;
+}
